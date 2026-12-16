@@ -52,30 +52,15 @@ const categoryCards = [
   }
 ];
 
-const exactCategoryText = [
-  "Painting: Interior & exterior painting services",
-  "Window Making: Custom windows & door frames",
-  "Plastering: Wall plastering & finishing",
-  "POP / False Ceiling: Modern false ceiling designs",
-  "PVC / Modular Work: Modular kitchen & furniture",
-  "Renovation: Complete home & office renovation",
-  "Maintenance, repairs, cleaning, and installation services"
-];
-
 export default function CategoryGrid() {
   return (
     <section className="section-strip" id="services-categories">
       <div className="page section-block">
         <div className="section-headline">
-          <h2>Work Categories</h2>
-          <p>Explore professional services for construction and interior improvement.</p>
+          <span className="section-kicker">Popular services</span>
+          <h2>What can we help you improve?</h2>
+          <p>Choose a specialty to explore trusted professionals and live listings.</p>
         </div>
-
-        <ul className="category-text-list">
-          {exactCategoryText.map((line) => (
-            <li key={line}>{line}</li>
-          ))}
-        </ul>
 
         <div className="category-grid">
           {categoryCards.map((category) => {
