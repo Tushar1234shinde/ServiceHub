@@ -5,7 +5,7 @@ const STORAGE_KEY = "marketplace-theme";
 
 function readTheme() {
   try {
-    return localStorage.getItem(STORAGE_KEY) || "light";
+    return localStorage.getItem(STORAGE_KEY) === "dark" ? "dark" : "light";
   } catch (e) {
     return "light";
   }

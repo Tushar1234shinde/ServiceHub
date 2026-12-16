@@ -20,7 +20,12 @@ export default function Navbar() {
         <span>ServiceHub</span>
       </Link>
 
-      <button className="menu-toggle" onClick={() => setMenuOpen((prev) => !prev)} aria-label="Toggle menu">
+      <button
+        className="menu-toggle"
+        onClick={() => setMenuOpen((prev) => !prev)}
+        aria-label="Toggle navigation menu"
+        aria-expanded={menuOpen}
+      >
         {menuOpen ? "Close" : "Menu"}
       </button>
 
@@ -45,7 +50,13 @@ export default function Navbar() {
       </nav>
 
       <div className="topbar-meta">
-        <button className="theme-toggle" onClick={toggleTheme} aria-label="Toggle light and dark theme">
+        <button
+          className="theme-toggle"
+          onClick={toggleTheme}
+          aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+          aria-pressed={theme === "dark"}
+          title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+        >
           {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
           <span>{theme === "dark" ? "Light" : "Dark"}</span>
         </button>
